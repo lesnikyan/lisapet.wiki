@@ -1,7 +1,8 @@
 code:
+
 <poem>
 i : int = 0x123
 
-<span style="color:red">func</span> foo(x)
+<span style="color:red;">func</span> foo(x)
     x + x
 </poem>
